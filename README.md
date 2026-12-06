@@ -75,18 +75,34 @@ These metrics measure retrieval performance on evaluable benchmark queries, not 
 
 ### 3. LLM-Based Sentiment & Topic Classification
 
-A local LLM application for customer review classification.
+A local LLM application for automated customer review
+sentiment and multi-label topic classification.
 
 **Key implementations:**
 
-- Positive, Negative and Neutral sentiment classification
-- Multi-label topic classification
-- Local LLM inference using Gemma 3:1B
+- Local inference using Ollama and Gemma 3:1B
 - Pydantic structured output validation
-- Prompt engineering and refinement
-- Excel-based batch processing
+- Few-shot prompt engineering
+- Data preprocessing and duplicate removal
+- Automated evaluation and error analysis
+
+**Evaluation Results:**
+
+| Metric | Score |
+|---|---:|
+| Sentiment Accuracy | 100% |
+| Topic Exact Match | 86.67% |
+| Micro Precision | 94.44% |
+| Micro Recall | 89.47% |
+| Micro F1-score | 91.89% |
+| Average Processing Time | 1.19 seconds |
+
+Results measured on a 15-review synthetic baseline
+benchmark, not an independent production dataset.
 
 **Tech Stack:** Python, Ollama, Gemma, Pydantic, Pandas
+
+[View Project Repository](https://github.com/chitrasakthivel/LLM-Sentiment-Analysis)
 
 ## 📚 Currently Learning
 
